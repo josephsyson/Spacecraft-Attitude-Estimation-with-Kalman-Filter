@@ -14,9 +14,9 @@ Spacecraft and satellites need to know their orientation at all times: solar pan
 ### Attitude Representation (Quaternions):
 Instead of using Euler angles which run the risk of losing a degree of freedom when two axes of rotation become parallel, unit quaternions will always represent an accurate rotation as they represent a magnitude of rotation around an arbitrary 3D axis. Attitude is propagated using quaternion multiplication which must be normalized to represent a valid rotation (hence a unit quaternion). Other quaternion aspects in the simulation include finding the difference between two rotational positions using the conjugate of the quaternion as well as transforming a quaternion into a rotation matrix for plotting.
 
-### True Motion and Sensors:
-The user is prompted to select both the true motion of the object as well as the sensor specifications. 
-- True motion: 
+### Simulation Specifications (User Specified):
+The first prompt is to specify the duration of the simulation which ranges from 0.5 to 720 hours which allows the Kalman filter enough time to converge onto an accurate estimate while limiting it to the assumption that the gyroscope would be recalibrated after a month. 
+- True Motion: The user can ch
 
 
 
