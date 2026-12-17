@@ -12,7 +12,7 @@ Spacecraft and satellites need to know their orientation at all times: solar pan
 ## Example Outputs
 
 ### Progression of True Attitude vs. Sensor Estimation vs. Kalman Filter Estimation
-![Progression of True Attitude vs. Sensor Estimation vs. Kalman Filter Estimation](attitude.animation.gif)
+![Progression of True Attitude vs. Sensor Estimation vs. Kalman Filter Estimation](attitude_animation.gif)
 
 
 
