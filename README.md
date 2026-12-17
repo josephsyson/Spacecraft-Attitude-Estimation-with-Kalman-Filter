@@ -11,7 +11,14 @@ Spacecraft and satellites need to know their orientation at all times: solar pan
 
 ## How It Works
 
-### - Attitude Representation (Quaternions):
+### Attitude Representation (Quaternions):
+Instead of using Euler angles which run the risk of losing a degree of freedom when two axes of rotation become parallel, unit quaternions will always represent an accurate rotation as they represent a magnitude of rotation around an arbitrary 3D axis. Attitude is propagated using quaternion multiplication which must be normalized to represent a valid rotation (hence a unit quaternion). Other quaternion aspects in the simulation include finding the difference between two rotational positions using the conjugate of the quaternion as well as transforming a quaternion into a rotation matrix for plotting.
+
+### True Motion and Sensors:
+The user is prompted to select both the true motion of the object as well as the sensor specifications. 
+- True motion: 
+
+
 
 
 
