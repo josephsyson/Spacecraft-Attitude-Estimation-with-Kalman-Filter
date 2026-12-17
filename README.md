@@ -9,6 +9,8 @@ A MATLAB simulation that estimates a spacecraft's orientation by combining two i
 
 Spacecraft and satellites need to know their orientation at all times: solar panels must face the Sun, and instruments must stay pointed towards their targets. Real attitude determination systems pair an absolute attitude sensor (such as a star tracker) with an inertial sensor (such as a gyroscope), and use a state estimator like a Kalman filter to combine them into an estimate more accurate than either sensor alone.
 
+## Example Outputs
+
 ## How It Works
 
 ### Attitude Representation (Quaternions):
@@ -21,7 +23,11 @@ The first prompt is to specify the duration of the simulation which ranges from 
 - Sensors: The user is only able to select from default and custom values.
   - Default:
     - Star Tracker: CT-601, 3 arcsec angular noise, one measurement every 8 seconds.
-    - Gyroscope: DRIRU-II-class, 0.0206 arcsec/s<sup>.5</sup>
+    - Gyroscope: DRIRU-II-class, 0.0206 arcsec/s<sup>1/2</sup> noise, 0.5 arcsec/s initial bias, and a bias random walk of 2.06e-5 arcsec/s<sup>3/2</sup>, producing the slow drift seen in real gyros
+  - Custom:
+    - All values from the default sensors can be changed to custom values using the same units.
+
+### Kalman Filter
 
 
 
