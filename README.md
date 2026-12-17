@@ -1,5 +1,5 @@
 # Spacecraft Attitude Estimation with Kalman Filter
-Built for ASEN 1030 final project at CU Boulder. Includes the required project slides and reflection; however, the GitHub repository is my own addition to publicly share my work.
+Built for the ASEN 1030 final project at CU Boulder. The course required the slides and reflection; I published the code and write-up here on my own to share the work publicly.
 
 ## Summary
 
@@ -7,10 +7,11 @@ A MATLAB simulation that estimates a spacecraft's orientation by combining two i
 
 ## Importance
 
-Spacecraft and satellites need to know their orientation at all times: solar panels must face the Sun, and instruments must stay pointed towards their targets. Real attitude determination systems pair an absolute attitude sensor (such as star tracker) with an inertial sensor (such as a gyroscope) to combine two inaccurate sensors into a mathematical state estimator (such as a Kalman filter) and produce an estimate that allows the spacecraft to remain oriented correctly.
+Spacecraft and satellites need to know their orientation at all times: solar panels must face the Sun, and instruments must stay pointed towards their targets. Real attitude determination systems pair an absolute attitude sensor (such as a star tracker) with an inertial sensor (such as a gyroscope), and use a state estimator like a Kalman filter to combine them into an estimate more accurate than either sensor alone.
 
-## Features
+## How It Works
 
-### Quaternion Mathematics
+### - Attitude Representation (Quaternions):
+
 
 
