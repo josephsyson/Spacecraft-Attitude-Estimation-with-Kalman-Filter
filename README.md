@@ -18,8 +18,10 @@ Instead of using Euler angles which run the risk of losing a degree of freedom w
 The first prompt is to specify the duration of the simulation which ranges from 0.5 to 720 hours which allows the Kalman filter enough time to converge onto an accurate estimate while limiting it to the assumption that the gyroscope would be recalibrated after a month. Then for the following categories the user can choose between default, custom, or random values:
 - Initial True Position: The default value is the identity quaternion [1,0,0,0] otherwise it ensures both the random or custom valued quaternions are normalized before performing calculations.
 - Angular Velocity (Constant): There is no default for this option. The user is prompted to select custom or random 3D angular velocity in radians per second.
-- Sensors:
-  - Default: 
+- Sensors: The user is only able to select from default and custom values.
+  - Default:
+    - Star Tracker: CT-601, 3 arcsec angular noise, one measurement every 8 seconds.
+    - Gyroscope: DRIRU-II-class, 0.0206 arcsec/s<sup>.5</sup>
 
 
 
