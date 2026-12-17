@@ -15,8 +15,11 @@ Spacecraft and satellites need to know their orientation at all times: solar pan
 Instead of using Euler angles which run the risk of losing a degree of freedom when two axes of rotation become parallel, unit quaternions will always represent an accurate rotation as they represent a magnitude of rotation around an arbitrary 3D axis. Attitude is propagated using quaternion multiplication which must be normalized to represent a valid rotation (hence a unit quaternion). Other quaternion aspects in the simulation include finding the difference between two rotational positions using the conjugate of the quaternion as well as transforming a quaternion into a rotation matrix for plotting.
 
 ### Simulation Specifications (User Specified):
-The first prompt is to specify the duration of the simulation which ranges from 0.5 to 720 hours which allows the Kalman filter enough time to converge onto an accurate estimate while limiting it to the assumption that the gyroscope would be recalibrated after a month. 
-- True Motion: The user can ch
+The first prompt is to specify the duration of the simulation which ranges from 0.5 to 720 hours which allows the Kalman filter enough time to converge onto an accurate estimate while limiting it to the assumption that the gyroscope would be recalibrated after a month. Then for the following categories the user can choose between default, custom, or random values:
+- Initial True Position: The default value is the identity quaternion [1,0,0,0] otherwise it ensures both the random or custom valued quaternions are normalized before performing calculations.
+- Angular Velocity (Constant): There is no default for this option. The user is prompted to select custom or random 3D angular velocity in radians per second.
+- Sensors:
+  - Default: 
 
 
 
